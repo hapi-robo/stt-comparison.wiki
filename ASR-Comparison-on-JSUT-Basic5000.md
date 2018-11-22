@@ -18,18 +18,19 @@ The Levenshtein Ratio is used to measure transcription accuracy. This is a commo
 Time is measured from when the audio data is sent for processing to when the transcription text is returned. When an ASR server location can be selected, the geographically closest server to Tokyo, Japan was chosen.
 
 # Results
+The following charts show only a subset of results, but should provide a general idea of the performance.
+
+![Levenshtein Ratio Comparison on JSUT Basic5000](https://docs.google.com/spreadsheets/d/e/2PACX-1vSaFErmMwddzJ63QbsbcH6Uyy2lavmot_0RClnzohbOAYHPxSzkd25HWhSrMHon5bdISu1x5htfaGbv/pubchart?oid=1194709369&format=image)
+
+![Processing Time Comparison on JSUT Basic5000](https://docs.google.com/spreadsheets/d/e/2PACX-1vSaFErmMwddzJ63QbsbcH6Uyy2lavmot_0RClnzohbOAYHPxSzkd25HWhSrMHon5bdISu1x5htfaGbv/pubchart?oid=1244585744&format=image)
+
+# Summary
 | | Fuetrek | Google | IBM | Wit.ai |
 | -------- | -------- | -------- | -------- | -------- |
 | Average Levenshtein Ratio | 0.837 | 0.922 | 0.904 | 0.920 |
 | Average Processing Time (sec.) | 4.139 | 1.286 | 2.752 | 2.56 |
 
 **Note**: A larger Levenshtein Ratio represents better accuracy.
-
-The following charts show only a subset of results, but should provide a general idea of the performance.
-
-![Levenshtein Ratio Comparison on JSUT Basic5000](https://docs.google.com/spreadsheets/d/e/2PACX-1vSaFErmMwddzJ63QbsbcH6Uyy2lavmot_0RClnzohbOAYHPxSzkd25HWhSrMHon5bdISu1x5htfaGbv/pubchart?oid=1194709369&format=image)
-
-![Processing Time Comparison on JSUT Basic5000](https://docs.google.com/spreadsheets/d/e/2PACX-1vSaFErmMwddzJ63QbsbcH6Uyy2lavmot_0RClnzohbOAYHPxSzkd25HWhSrMHon5bdISu1x5htfaGbv/pubchart?oid=1244585744&format=image)
 
 # Reference
 Ryosuke Sonobe, Shinnosuke Takamichi and Hiroshi Saruwatari,  "JSUT corpus: 
