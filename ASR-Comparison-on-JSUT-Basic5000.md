@@ -27,8 +27,8 @@ The following charts show only a subset of results, but should provide a general
 # Summary
 | | Fuetrek | Google | IBM | Wit.ai |
 | -------- | -------- | -------- | -------- | -------- |
-| Average Levenshtein Ratio | 0.837 | 0.922 | 0.904 | 0.920 |
-| Average Processing Time (sec.) | 4.139 | 1.286 | 2.752 | 2.56 |
+| Average Levenshtein Ratio | 0.794 | 0.922 | 0.904 | 0.920 |
+| Average Processing Time (sec.) | 4.441 | 1.286 | 2.752 | 2.56 |
 
 **Note**: A larger Levenshtein Ratio represents better accuracy.
 
