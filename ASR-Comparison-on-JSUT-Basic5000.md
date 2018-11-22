@@ -33,7 +33,7 @@ The following charts show only a subset of results, but should provide a general
 **Note**: A larger Levenshtein Ratio represents better accuracy.
 
 # Reference
-Ryosuke Sonobe, Shinnosuke Takamichi and Hiroshi Saruwatari,  "JSUT corpus: 
+* Ryosuke Sonobe, Shinnosuke Takamichi and Hiroshi Saruwatari,  "JSUT corpus: 
 free large-scale Japanese speech corpus for end-to-end speech synthesis," 
 arXiv preprint, 1711.00354, 2017. (https://arxiv.org/pdf/1711.00354.pdf)
 https://sites.google.com/site/shinnosuketakamichi/publication/jsut
