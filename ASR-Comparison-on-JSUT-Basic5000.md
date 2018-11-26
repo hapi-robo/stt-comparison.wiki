@@ -17,7 +17,7 @@ The Levenshtein Ratio is used to measure transcription accuracy. This is a commo
 Time is measured from when the audio data is sent for processing to when the transcription text is returned. When an ASR server location can be selected, the geographically closest server to Tokyo, Japan was chosen.
 
 ## Results
-The following charts show only a subset of results, but should provide a general idea of the performance.
+The following charts show only a subset of results (i.e. 50 samples), but should provide a general idea of the performance.
 
 ![Levenshtein Ratio Comparison on JSUT Basic5000](https://docs.google.com/spreadsheets/d/e/2PACX-1vSaFErmMwddzJ63QbsbcH6Uyy2lavmot_0RClnzohbOAYHPxSzkd25HWhSrMHon5bdISu1x5htfaGbv/pubchart?oid=1194709369&format=image)
 
